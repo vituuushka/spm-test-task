@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Тестовое задание SPM</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <script
+      src="https://api-maps.yandex.ru/2.1/?apikey=YOUR_API_KEY&lang=ru_RU"
+      type="text/javascript"
+    ></script>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__top">
+        <div class="container">
+          <div class="header__top-inner">
+            <div class="header__contacts">
+              <div class="header__dropdown">
+                <button class="header__dropdown-trigger">
+                  <svg class="icon" width="18" height="18">
+                    <use xlink:href="images/sprite.svg#icon-phone"></use>
+                  </svg>
+                  Телефоны для связи
+                  <svg class="icon icon-arrow" width="7" height="6">
+                    <use xlink:href="images/sprite.svg#icon-arrow"></use>
+                  </svg>
+                </button>
+                <div class="header__dropdown-menu">
+                  <a href="tel:+78463004411" class="header__dropdown-item"
+                    >+7 (846) 300-44-11</a
+                  >
+                  <a href="tel:+78482229041" class="header__dropdown-item"
+                    >+7 (848) 222-90-41</a
+                  >
+                </div>
+              </div>
+              <div class="header__dropdown">
+                <button class="header__dropdown-trigger">
+                  <svg class="icon" width="18" height="18">
+                    <use xlink:href="images/sprite.svg#icon-location"></use>
+                  </svg>
+                  Адрес: Пушкина 37
+                  <svg class="icon icon-arrow" width="7" height="6">
+                    <use xlink:href="images/sprite.svg#icon-arrow"></use>
+                  </svg>
+                </button>
+                <div class="header__dropdown-menu">
+                  <a href="#" class="header__dropdown-item"
+                    >г. Москва, ул. Пушкина 27</a
+                  >
+                  <a href="#" class="header__dropdown-item"
+                    >г. Санкт-Петербург, Невский пр. 15</a
+                  >
+                  <a href="#" class="header__dropdown-item"
+                    >г. Казань, ул. Баумана 52</a
+                  >
+                </div>
+              </div>
+              <div class="header__dropdown">
+                <button class="header__dropdown-trigger">
+                  <svg class="icon" width="18" height="18">
+                    <use xlink:href="images/sprite.svg#icon-clock"></use>
+                  </svg>
+                  Режим работы
+                  <svg class="icon icon-arrow" width="7" height="6">
+                    <use xlink:href="images/sprite.svg#icon-arrow"></use>
+                  </svg>
+                </button>
+                <div class="header__dropdown-menu">
+                  <span class="header__dropdown-item">Пн-Пт: 9:00 - 18:00</span>
+                  <span class="header__dropdown-item">Сб: 10:00 - 15:00</span>
+                  <span class="header__dropdown-item">Вс: выходной</span>
+                </div>
+              </div>
+              <a href="mailto:example@lorem.ru" class="header__contact">
+                <svg class="icon" width="18" height="18">
+                  <use xlink:href="images/sprite.svg#icon-mail"></use>
+                </svg>
+                example@mail.ru
+              </a>
+            </div>
+            <div class="header__actions">
+              <button class="header__search">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                >
+                  <circle cx="11" cy="11" r="8" stroke-width="2" />
+                  <path
+                    d="m21 21-4.35-4.35"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="header__main">
+        <div class="container">
+          <div class="header__main-inner">
+            <div class="header__main-inner-left">
+              <a href="/" class="header__logo">
+                <img src="icons/logo.svg" alt="Logo" class="header__logo-img" />
+              </a>
+
+              <nav class="header__nav">
+                <ul class="header__menu">
+                  <li class="header__menu-item">
+                    <a href="#lorem-ipsum" class="header__menu-link"
+                      >Lorem ipsum</a
+                    >
+                  </li>
+                  <li class="header__menu-item">
+                    <a href="#dolor-sit-amet" class="header__menu-link"
+                      >Dolor sit amet</a
+                    >
+                  </li>
+                  <li class="header__menu-item">
+                    <a href="#donec-sodales" class="header__menu-link"
+                      >Donec sodales</a
+                    >
+                  </li>
+                </ul>
+              </nav>
+            </div>
+            <button class="header__cta btn btn--primary">Aenean commodo</button>
+
+            <button class="header__burger" aria-label="Открыть меню">
+              <svg width="24" height="24">
+                <use xlink:href="icons/sprite.svg#icon-menu"></use>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-menu">
+      <div class="mobile-menu__inner">
+        <button class="mobile-menu__close" aria-label="Закрыть меню">
+          <svg width="24" height="24">
+            <use xlink:href="icons/sprite.svg#icon-close"></use>
+          </svg>
+        </button>
+        <nav class="mobile-menu__nav">
+          <ul class="mobile-menu__list">
+            <li class="mobile-menu__item">
+              <a href="#lorem-ipsum" class="mobile-menu__link">Lorem ipsum</a>
+            </li>
+            <li class="mobile-menu__item">
+              <a href="#dolor-sit-amet" class="mobile-menu__link"
+                >Dolor sit amet</a
+              >
+            </li>
+            <li class="mobile-menu__item">
+              <a href="#donec-sodales" class="mobile-menu__link"
+                >Donec sodales</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <button class="mobile-menu__cta btn btn--primary">
+          Aenean commodo
+        </button>
+      </div>
+    </div>
+
+    <section class="hero">
+      <div class="container">
+        <div class="hero__inner">
+          <div class="hero__content">
+            <h1 class="hero__title">
+              Lorem ipsum dolor sit amet Aenean commodo
+            </h1>
+            <p class="hero__text">
+              Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean
+              commodo ligula eget dolor
+            </p>
+            <button class="hero__btn btn btn--white">Aenean commodo</button>
+            <p class="hero__subtitle">
+              Оставьте заявку на бесплатную консультацию
+            </p>
+          </div>
+          <div class="hero__image">
+            <img
+              src="images/main-statue.png"
+              alt="Статуя на главной"
+              class="hero__img"
+            />
+            <div class="hero__dots"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="lorem-ipsum">
+      <div class="container">
+        <h2 class="features__title section-title">Lorem ipsum</h2>
+        <div class="features__grid">
+          <div class="features__item features__item--large">
+            <div class="features__top">
+              <div class="features__number">01</div>
+              <h3 class="features__subtitle">Lorem ipsum</h3>
+            </div>
+            <p class="features__text">
+              Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean
+              commodo ligula eget dolor
+            </p>
+          </div>
+          <div class="features__item features__item--small">
+            <div class="features__top">
+              <div class="features__number">02</div>
+              <h3 class="features__subtitle">Lorem ipsum</h3>
+            </div>
+            <p class="features__text">
+              Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean
+              commodo ligula eget dolor
+            </p>
+          </div>
+          <div class="features__item features__item--small">
+            <div class="features__top">
+              <div class="features__number">03</div>
+              <h3 class="features__subtitle">Lorem ipsum</h3>
+            </div>
+            <p class="features__text">
+              Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean
+              commodo ligula
+            </p>
+          </div>
+          <div class="features__item features__item--large">
+            <div class="features__top">
+              <div class="features__number">04</div>
+              <h3 class="features__subtitle">Lorem ipsum</h3>
+            </div>
+            <p class="features__text">
+              Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean
+              commodo ligula
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="dolor-sit-amet">
+      <div class="container">
+        <h2 class="services__title section-title">Dolor sit amet</h2>
+        <div class="services__slider-wrapper">
+          <button class="services__nav services__nav--prev">
+            <svg width="24" height="24">
+              <use xlink:href="icons/sprite.svg#icon-arrow-left"></use>
+            </svg>
+          </button>
+
+          <div class="swiper services__slider">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="service-card service-card--purple">
+                  <div class="service-card__icon">
+                    <svg class="icon" width="61" height="61">
+                      <use
+                        xlink:href="images/sprite.svg#icon-legal-document"
+                      ></use>
+                    </svg>
+                  </div>
+                  <h3 class="service-card__title">Lorem ipsum</h3>
+                  <p class="service-card__text">
+                    Lorem ipsum dolor sit amet, consectetuer adipiscing elit.
+                    Aenean commodo ligula eget dolor. Aenean massa. Cum sociis
+                    natoque penatibus et magnis dis parturient montes
+                  </p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="service-card service-card--blue">
+                  <div class="service-card__icon">
+                    <svg class="icon" width="61" height="61">
+                      <use xlink:href="images/sprite.svg#icon-auction"></use>
+                    </svg>
+                  </div>
+                  <h3 class="service-card__title">Lorem ipsum</h3>
+                  <p class="service-card__text">
+                    Lorem ipsum dolor sit amet, consectetuer adipiscing elit.
+                    Aenean commodo ligula eget dolor. Aenean massa. Cum sociis
+                    natoque penatibus et magnis dis parturient montes
+                  </p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="service-card service-card--pink">
+                  <div class="service-card__icon">
+                    <svg class="icon" width="61" height="61">
+                      <use xlink:href="images/sprite.svg#icon-protected"></use>
+                    </svg>
+                  </div>
+                  <h3 class="service-card__title">Lorem ipsum</h3>
+                  <p class="service-card__text">
+                    Lorem ipsum dolor sit amet, consectetuer adipiscing elit.
+                    Aenean commodo ligula eget dolor. Aenean massa. Cum sociis
+                    natoque penatibus et magnis dis parturient montes
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button class="services__nav services__nav--next">
+            <svg width="24" height="24">
+              <use xlink:href="icons/sprite.svg#icon-arrow-right"></use>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="team" id="donec-sodales">
+      <div class="container">
+        <h2 class="team__title section-title">Donec sodales</h2>
+        <div class="swiper team__slider">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="lawyer-card">
+                <div class="lawyer-card__image">
+                  <img src="images/statue-lawyer.png" alt="CURSUS NUNC" />
+                </div>
+                <div class="lawyer-card__content">
+                  <h3 class="lawyer-card__name">CURSUS NUNC</h3>
+                  <p class="lawyer-card__position">BLANDIT VEL</p>
+                  <p class="lawyer-card__description">Curabitur ullamcorper</p>
+                  <div class="lawyer-card__tags">
+                    <span class="lawyer-card__tag">46/48</span>
+                    <span class="lawyer-card__tag">48/50</span>
+                    <span class="lawyer-card__tag">50/52</span>
+                    <span class="lawyer-card__tag">52/54</span>
+                  </div>
+                  <div class="lawyer-card__actions">
+                    <button
+                      class="lawyer-card__btn btn btn--primary js-open-etiam-popup"
+                    >
+                      Etiam
+                    </button>
+                    <button
+                      class="lawyer-card__btn lawyer-card__btn--outline btn btn--outline js-open-popup"
+                    >
+                      rhoncus
+                    </button>
+                  </div>
+                  <div class="lawyer-card__price">999$</div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="lawyer-card">
+                <div class="lawyer-card__image">
+                  <img src="images/statue-lawyer-2.png" alt="AUGUE VELIT" />
+                </div>
+                <div class="lawyer-card__content">
+                  <h3 class="lawyer-card__name">AUGUE VELIT</h3>
+                  <p class="lawyer-card__position">LUCTUS PULVINAR</p>
+                  <p class="lawyer-card__description">Curabitur ullamcorper</p>
+                  <div class="lawyer-card__tags">
+                    <span class="lawyer-card__tag">46/48</span>
+                    <span class="lawyer-card__tag">48/50</span>
+                    <span class="lawyer-card__tag">50/52</span>
+                    <span class="lawyer-card__tag">52/54</span>
+                  </div>
+                  <div class="lawyer-card__actions">
+                    <button
+                      class="lawyer-card__btn btn btn--primary js-open-etiam-popup"
+                    >
+                      Etiam
+                    </button>
+                    <button
+                      class="lawyer-card__btn lawyer-card__btn--outline btn btn--outline js-open-popup"
+                    >
+                      rhoncus
+                    </button>
+                  </div>
+                  <div class="lawyer-card__price">989$</div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="lawyer-card">
+                <div class="lawyer-card__image">
+                  <img
+                    src="images/statue-lawyer-3.png"
+                    alt="BIBENDUM SODALES"
+                  />
+                </div>
+                <div class="lawyer-card__content">
+                  <h3 class="lawyer-card__name">BIBENDUM SODALES</h3>
+                  <p class="lawyer-card__position">HENDRERIT ID</p>
+                  <p class="lawyer-card__description">Curabitur ullamcorper</p>
+                  <div class="lawyer-card__tags">
+                    <span class="lawyer-card__tag">46/48</span>
+                    <span class="lawyer-card__tag">48/50</span>
+                    <span class="lawyer-card__tag">50/52</span>
+                    <span class="lawyer-card__tag">52/54</span>
+                  </div>
+                  <div class="lawyer-card__actions">
+                    <button
+                      class="lawyer-card__btn btn btn--primary js-open-etiam-popup"
+                    >
+                      Etiam
+                    </button>
+                    <button
+                      class="lawyer-card__btn lawyer-card__btn--outline btn btn--outline js-open-popup"
+                    >
+                      rhoncus
+                    </button>
+                  </div>
+                  <div class="lawyer-card__price">997$</div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="lawyer-card">
+                <div class="lawyer-card__image">
+                  <img
+                    src="images/statue-lawyer-3.png"
+                    alt="BIBENDUM SODALES"
+                  />
+                </div>
+                <div class="lawyer-card__content">
+                  <h3 class="lawyer-card__name">BIBENDUM SODALES</h3>
+                  <p class="lawyer-card__position">HENDRERIT ID</p>
+                  <p class="lawyer-card__description">Curabitur ullamcorper</p>
+                  <div class="lawyer-card__tags">
+                    <span class="lawyer-card__tag">46/48</span>
+                    <span class="lawyer-card__tag">48/50</span>
+                    <span class="lawyer-card__tag">50/52</span>
+                    <span class="lawyer-card__tag">52/54</span>
+                  </div>
+                  <div class="lawyer-card__actions">
+                    <button
+                      class="lawyer-card__btn btn btn--primary js-open-etiam-popup"
+                    >
+                      Etiam
+                    </button>
+                    <button
+                      class="lawyer-card__btn lawyer-card__btn--outline btn btn--outline js-open-popup"
+                    >
+                      rhoncus
+                    </button>
+                  </div>
+                  <div class="lawyer-card__price">777$</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__inner">
+          <div class="footer__info">
+            <div class="footer__logo">
+              <img src="icons/logo.svg" alt="Logo" class="footer__logo-img" />
+            </div>
+            <p class="footer__text">
+              Lörem ipsum od ohet dilogi. Bell trabel, samuligt, ohöbel utom
+              diska. Jinesade bel när feras redorade i belogi. FAR paratyp i
+              muvåning, och pesask vyfisat. Viktiga poddradio har un mad och
+              inde.
+            </p>
+            <div class="footer__socials">
+              <a href="#" class="footer__social" aria-label="Facebook">
+                <svg width="24" height="24">
+                  <use xlink:href="icons/sprite.svg#icon-facebook"></use>
+                </svg>
+              </a>
+              <a href="#" class="footer__social" aria-label="Twitter">
+                <svg width="24" height="24">
+                  <use xlink:href="icons/sprite.svg#icon-twitter"></use>
+                </svg>
+              </a>
+              <a href="#" class="footer__social" aria-label="LinkedIn">
+                <svg width="24" height="24">
+                  <use xlink:href="icons/sprite.svg#icon-linkedin"></use>
+                </svg>
+              </a>
+              <a href="#" class="footer__social" aria-label="Instagram">
+                <svg width="24" height="24">
+                  <use xlink:href="icons/sprite.svg#icon-instagram"></use>
+                </svg>
+              </a>
+            </div>
+            <p class="footer__copyright footer__copyright-desc">
+              © ООО "Lorem ipsum dolor" 2023 Все права защищены
+            </p>
+          </div>
+
+          <div class="footer__links">
+            <h4 class="footer__heading">Page</h4>
+            <ul class="footer__list">
+              <li class="footer__list-item">
+                <a href="#" class="footer__link">Lorem ipsum</a>
+              </li>
+              <li class="footer__list-item">
+                <a href="#" class="footer__link">Dolor sit amet</a>
+              </li>
+              <li class="footer__list-item">
+                <a href="#" class="footer__link">Dolor sit amet</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer__map-wrapper">
+            <h4 class="footer__heading">Maps Location</h4>
+            <div id="map" class="footer__map"></div>
+          </div>
+
+          <div class="footer__logo-bottom footer__logo-desc">
+            <img
+              src="./icons/logo-company-footer.png"
+              alt="S2M"
+              class="footer__brand"
+            />
+          </div>
+        </div>
+
+        <div class="footer__bottom footer__bottom-mobile">
+          <p class="footer__copyright">
+            © ООО "Lorem ipsum dolor" 2023 Все права защищены
+          </p>
+          <div class="footer__logo-bottom">
+            <img
+              src="./icons/logo-company-footer.png"
+              alt="S2M"
+              class="footer__brand"
+            />
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="popup" id="popup">
+      <div class="popup__overlay js-close-popup"></div>
+      <div class="popup__content">
+        <button class="popup__close js-close-popup" aria-label="Закрыть">
+          <svg width="24" height="24">
+            <use xlink:href="icons/sprite.svg#icon-close"></use>
+          </svg>
+        </button>
+
+        <div class="popup__body">
+          <div class="popup__image">
+            <img src="images/statue-lawyer.jpg" alt="CURSUS NUNC" />
+          </div>
+          <div class="popup__info">
+            <h3 class="popup__title">Cursus nunc</h3>
+            <p class="popup__subtitle">BLANDIT VEL</p>
+            <div class="popup__description">
+              <p>
+                Curabitur ullamcorper ut nisl ultor et ipsum a congue ut
+                bibendum vitae turpis. Praes et ultricies sapien. Sed vel
+                finibus mauris, vel tristique diam.
+              </p>
+              <p>
+                <strong>In vel lectus</strong><br />
+                Mauris ac tempus mauris. Sed congue ligula vel interdum
+                porttitor. In suscipit tellus arcu, eget ornare nunc vestibulum
+                at. Nulla vitae laoreet massa.
+              </p>
+              <p>
+                <strong>Dolor Nisi</strong><br />
+                Sed vel erat ex. Pellentesque non augue turpis.
+              </p>
+            </div>
+            <form class="popup__form">
+              <h4 class="popup__form-title">AENEAN MASSA</h4>
+              <input
+                type="text"
+                class="popup__input"
+                placeholder="Lorem ipsum"
+                required
+              />
+              <input
+                type="text"
+                class="popup__input"
+                placeholder="Dolor sit amet"
+                required
+              />
+              <input
+                type="email"
+                class="popup__input"
+                placeholder="Email address"
+                required
+              />
+              <div class="popup__checkboxes">
+                <label class="popup__checkbox">
+                  <input type="checkbox" />
+                  <span>At vero senectus</span>
+                </label>
+                <label class="popup__checkbox">
+                  <input type="checkbox" />
+                  <span>At vero senectus</span>
+                </label>
+              </div>
+              <button type="submit" class="popup__submit btn btn--primary">
+                Aenean
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="popup popup--etiam" id="popup-etiam">
+      <div class="popup__overlay js-close-etiam-popup"></div>
+      <div class="popup__content popup__content--small">
+        <button class="popup__close js-close-etiam-popup" aria-label="Закрыть">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+
+        <div class="popup__body popup__body--centered">
+          <div class="popup__info popup__info--full">
+            <h3 class="popup__title popup__title--large">AENEAN MASSA</h3>
+            <p class="popup__description-text">
+              Cum sociis natoque penatibus et magnis dis parturient montes,
+              nascetur ridiculus mus. Donec quam felis, ultricies nec,
+              pellentesque eu, pretium quis, sem.
+            </p>
+            <form class="popup__form popup__form--etiam">
+              <input
+                type="text"
+                class="popup__input"
+                placeholder="Lorem ipsum"
+                required
+              />
+              <input
+                type="text"
+                class="popup__input"
+                placeholder="Dolor sit amet"
+                required
+              />
+              <input
+                type="email"
+                class="popup__input"
+                placeholder="Email address"
+                required
+              />
+              <button type="submit" class="popup__submit btn btn--primary">
+                Etiam
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>

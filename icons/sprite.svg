@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  
+  <!-- Document/Contract Icon -->
+  <symbol id="icon-document" viewBox="0 0 61 61">
+    <path d="M43.125 5.08301H17.875C15.8042 5.08301 14.1458 6.74134 14.1458 8.81217V52.1872C14.1458 54.258 15.8042 55.9163 17.875 55.9163H43.125C45.1958 55.9163 46.8542 54.258 46.8542 52.1872V8.81217C46.8542 6.74134 45.1958 5.08301 43.125 5.08301Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M35.6667 17.3337H25.3333M35.6667 28.5003H25.3333M35.6667 39.667H25.3333" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <!-- Hammer/Gavel Icon -->
+  <symbol id="icon-gavel" viewBox="0 0 61 61">
+    <path d="M15.25 45.75L5.08333 55.9167M15.25 45.75L20.1667 40.8333M15.25 45.75L25.4167 35.5833M40.8333 20.1667L35.5833 25.4167M40.8333 20.1667L45.75 15.25M40.8333 20.1667L30.6667 30.3333M45.75 15.25L55.9167 5.08333M45.75 15.25L50.6667 10.3333M30.6667 30.3333L25.4167 35.5833M30.6667 30.3333L35.5833 25.4167M25.4167 35.5833L35.5833 25.4167" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </symbol>
+
+  <!-- Shield/Protection Icon -->
+  <symbol id="icon-shield" viewBox="0 0 61 61">
+    <path d="M9.94824 0.119141C8.79258 0.405079 7.7084 1.28672 7.18418 2.3709C6.88633 2.97852 6.8625 3.18105 6.81484 4.78945L6.76719 6.52891L5.13496 6.57656C3.6457 6.6123 3.46699 6.64805 2.8832 6.9459C2.04922 7.38672 1.3582 8.10156 0.965039 8.92363L0.655273 9.59082V33.7764V57.9619L0.988867 58.6291C1.37012 59.4273 2.27559 60.309 3.06191 60.6783L3.63379 60.9404L26.0322 60.9762C51.4211 61.0119 48.8 61.1191 50.6348 59.9158C54.9357 57.0803 58.7602 50.9684 59.9992 44.9518C60.3686 43.1766 60.4639 40.21 60.1898 39.4117C59.892 38.5777 59.2725 38.1607 54.3043 35.4801C51.6594 34.0504 49.4672 32.8828 49.4195 32.8828C49.36 32.8828 49.3242 28.0219 49.3242 22.0887C49.3242 15.0713 49.2766 11.223 49.2051 11.0801C49.1098 10.8895 42.5094 5.20644 37.4936 0.976955L36.3379 0L23.3158 0.0119133C16.1674 0.0238304 10.1508 0.0595703 9.94824 0.119141ZM51.2305 42.5928C51.0637 42.6881 50.0033 43.7246 48.8715 44.916L46.7984 47.0605L45.893 46.2266C45.3926 45.7619 44.8564 45.3568 44.7135 45.3211C43.9986 45.1424 43.248 45.7023 43.248 46.4053C43.248 46.6436 43.2957 46.9295 43.3672 47.0486C43.4268 47.1678 44.1178 47.8588 44.9041 48.5975C47.001 50.5395 46.6555 50.6348 50.0391 47.1678C51.5164 45.6547 52.7793 44.2965 52.8627 44.1535C53.4465 43.1408 52.267 42.009 51.2305 42.5928Z" fill="currentColor"/>
+  </symbol>
+
+  <!-- Phone Icon -->
+  <symbol id="icon-phone" viewBox="0 0 24 24">
+    <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <!-- Email Icon -->
+  <symbol id="icon-email" viewBox="0 0 24 24">
+    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M22 6l-10 7L2 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <!-- Location Icon -->
+  <symbol id="icon-location" viewBox="0 0 24 24">
+    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <!-- Menu Icon (Burger) -->
+  <symbol id="icon-menu" viewBox="0 0 24 24">
+    <line x1="3" y1="6" x2="21" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <line x1="3" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <line x1="3" y1="18" x2="21" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+  <!-- Close Icon -->
+  <symbol id="icon-close" viewBox="0 0 24 24">
+    <line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+  <!-- Arrow Left -->
+  <symbol id="icon-arrow-left" viewBox="0 0 24 24">
+    <line x1="19" y1="12" x2="5" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="12 19 5 12 12 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <!-- Arrow Right -->
+  <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+    <line x1="5" y1="12" x2="19" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="12 5 19 12 12 19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <!-- Social Media Icons -->
+  <symbol id="icon-facebook" viewBox="0 0 24 24">
+    <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="icon-twitter" viewBox="0 0 24 24">
+    <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="icon-linkedin" viewBox="0 0 24 24">
+    <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" fill="currentColor"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="icon-instagram" viewBox="0 0 24 24">
+    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+</svg>
